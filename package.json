@@ -1,0 +1,1 @@
+{"name": "unit-cli", "version": "0.1.0", "description": "CLI for unit conversion", "bin": {"unit": "./unit.js"}, "main": "unit.js", "scripts": {"start": "node unit.js"}, "keywords": ["unit", "converter", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
